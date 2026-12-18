@@ -1,0 +1,3 @@
+name,duid,mw,mwh,tb_hours,note
+WSB,WTAHB1,850,1680,2,Waratah Super Battery. Compared with TB2. Treated as fully merchant (set mw/mwh to the merchant share to change that).
+Orana,ORABESS1,415,1660,4,Orana BESS. Compared with TB4. Treated as fully merchant.
